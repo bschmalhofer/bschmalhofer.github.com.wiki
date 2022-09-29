@@ -15,7 +15,7 @@ Die Tilde "~" und das einfache Hochkomma "'" sind keine Deadkeys. Sie werden ja 
 Die Taste "Druck" ist als Compose Key definiert. Siehe https://help.ubuntu.com/community/ComposeKey.
 Einige Buchstaben sind auch über AltGr verfügbar, aber das lasse ich außen vor, ist zu verwirrend.
 
-Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](http://www.mylhcv.com/wp-content/uploads/2017/08/Ti-Liv-Kre%CC%81yo%CC%80l-FINAL-1st-ed.pdf). Das Zirkumflex kann auf jeden Vokal sitzen, es wird nicht ausgesprochen, dient zur Unterscheidung von z.B. Mo (Ich) und Mô (Mein).
+Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1). Das Zirkumflex kann auf jeden Vokal sitzen, es wird nicht ausgesprochen, dient zur Unterscheidung von z.B. Mo (Ich) und Mô (Mein).
 Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 
 * Æ - U+000C6 - LATIN CAPITAL LETTER AE: compose A E
@@ -32,4 +32,14 @@ Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 * ò - U+000F2 - LATIN SMALL LETTER O WITH GRAVE: deadkey
 * Œ - U+00152 - LATIN CAPITAL LIGATURE OE: compose O E
 * œ - U+00153 - LATIN SMALL LIGATURE OE: compose o e
-***
+
+## Medien
+
+- Eine YouTube Liste: [Chanson en Kouri-Vini](https://www.youtube.com/playlist?list=PLvHnA-b1FuqXeHJm6dFPzuJH0u5houTLb) 
+- [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1)
+- [Diksonyær Kréyòl](https://www.louisianacreoledictionary.com/)
+- [Kouri-Vini Fact Sheet](http://www.mylhcv.com/languages/2/)
+- [Memrise](https://app.memrise.com/aprender/learn?course_id=1046984)
+- [Taalibs Seite](https://rouganou.com/)
+- Zona Linguaphile on Discord
+
