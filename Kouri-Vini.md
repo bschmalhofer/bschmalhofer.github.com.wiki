@@ -15,7 +15,7 @@ Die Taste "Druck" ist als Compose Key definiert. Siehe https://help.ubuntu.com/c
 Einige Buchstaben sind auch über AltGr verfügbar, aber das lasse ich außen vor, ist zu verwirrend.
 
 Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](http://www.mylhcv.com/wp-content/uploads/2017/08/Ti-Liv-Kre%CC%81yo%CC%80l-FINAL-1st-ed.pdf). Das Zirkumflex kann auf jeden Vokal sitzen, es wird nicht ausgesprochen, dient zur Unterscheidung von z.B. Mo (Ich) und Mô (Mein).
-Nicht verwendet wird: C außer in CH, Q, X,
+Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 
 * Æ - U+000C6 - LATIN CAPITAL LETTER AE: compose A E
 * æ - U+000E6 - LATIN SMALL LETTER AE: compose a e
