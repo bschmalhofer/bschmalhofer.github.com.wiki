@@ -9,7 +9,9 @@ Aktuell sind die Tasten für:
 - ´ - U+000B4 - ACUTE ACCENT
 - ` - U+00060 - GRAVE ACCENT
 
-als Deadkeys definiert. Also "`" + "`" = `. Bzw "`" + " " = `. "`" + "a" = à.
+als Deadkeys definiert. Also "\`" + "\`" = \`. Bzw "\`" + " " = \`. "\
+***
+`" + "a" = à.
 Die Tilde "~" und das einfache Hochkomma "'" sind keine Deadkeys. Sie werden ja für das Home-Verzeichnis und für Quotes dauernd gebraucht.
 Die Taste "Druck" ist als Compose Key definiert. Siehe https://help.ubuntu.com/community/ComposeKey.
 Einige Buchstaben sind auch über AltGr verfügbar, aber das lasse ich außen vor, ist zu verwirrend.
@@ -31,3 +33,4 @@ Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 * ò - U+000F2 - LATIN SMALL LETTER O WITH GRAVE: deadkey
 * Œ - U+00152 - LATIN CAPITAL LIGATURE OE: compose O E
 * œ - U+00153 - LATIN SMALL LIGATURE OE: compose o e
+***
