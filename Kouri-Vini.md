@@ -26,6 +26,8 @@ Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 * é - U+000E9 - LATIN SMALL LETTER E WITH ACUTE: deadkey
 * È - U+000C8 - LATIN CAPITAL LETTER E WITH GRAVE: deadkey
 * è - U+000E8 - LATIN SMALL LETTER E WITH GRAVE: deadkey
+* Ì - U+000CC - LATIN CAPITAL LETTER I WITH GRAVE: deadkey
+* ì - U+000EC - LATIN SMALL LETTER I WITH GRAVE: deadkey
 * Ñ - U+000D1 - LATIN CAPITAL LETTER N WITH TILDE: compose ~ N
 * ñ - U+000F1 - LATIN SMALL LETTER N WITH TILDE: compose ~ n
 * Ò - U+000D2 - LATIN CAPITAL LETTER O WITH GRAVE: deadkey
