@@ -15,7 +15,9 @@ Die Tilde "~" und das einfache Hochkomma "'" sind keine Deadkeys. Sie werden ja 
 Die Taste "Druck" ist als Compose Key definiert. Siehe https://help.ubuntu.com/community/ComposeKey.
 Einige Buchstaben sind auch über AltGr verfügbar, aber das lasse ich außen vor, ist zu verwirrend.
 
-Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1). Das Zirkumflex kann auf jeden Vokal sitzen, es wird nicht ausgesprochen, dient zur Unterscheidung von z.B. Mo (Ich) und Mô (Mein).
+Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1).
+Siehe auch [Louisiana Creole Alphabet (Updated)](https://www.youtube.com/watch?v=2iKAqEDkldc). Das Zirkumflex kann auf jeden Vokal sitzen.
+Es wird nicht ausgesprochen, dient nur zur Unterscheidung von z.B. Mo (Ich) und Mô (Mein).
 Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 
 * Æ - U+000C6 - LATIN CAPITAL LETTER AE: compose A E
