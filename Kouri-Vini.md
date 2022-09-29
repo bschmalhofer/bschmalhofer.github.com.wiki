@@ -42,4 +42,5 @@ Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 - [Memrise](https://app.memrise.com/aprender/learn?course_id=1046984)
 - [Taalibs Seite](https://rouganou.com/)
 - Zona Linguaphile on Discord
+- [Reddit](https://www.reddit.com/r/KouriVini/)
 
