@@ -35,7 +35,7 @@ Nicht verwendet wird: **C** außer in **CH**, **Q**, **X**,
 
 ## Medien
 
-- Eine YouTube Liste: [Chanson en Kouri-Vini](https://www.youtube.com/playlist?list=PLvHnA-b1FuqXeHJm6dFPzuJH0u5houTLb) 
+- Eine YouTube Liste: [Chanson-ye en Kouri-Vini](https://www.youtube.com/playlist?list=PLvHnA-b1FuqXeHJm6dFPzuJH0u5houTLb) 
 - [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1)
 - [Diksonyær Kréyòl](https://www.louisianacreoledictionary.com/)
 - [Kouri-Vini Fact Sheet](http://www.mylhcv.com/languages/2/)
