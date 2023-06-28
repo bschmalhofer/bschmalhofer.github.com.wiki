@@ -48,4 +48,5 @@ Accent aigu, per Deadkey, dient zur Verstärkung: á, é, í, ó und ú.
 - [Taalibs Seite](https://rouganou.com/)
 - Zona Linguaphile on Discord
 - [Reddit](https://www.reddit.com/r/KouriVini/)
+- [Mehr Resourcen](https://sites.google.com/view/kouri-vini/start-here/resources)
 
