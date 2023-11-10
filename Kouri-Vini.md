@@ -50,3 +50,11 @@ Accent aigu, per Deadkey, dient zur Verstärkung: á, é, í, ó und ú.
 - [Reddit](https://www.reddit.com/r/KouriVini/)
 - [Mehr Resourcen](https://sites.google.com/view/kouri-vini/start-here/resources)
 
+## Louisiana Kreol in 66 Sprachen
+
+Extrahiert aus dem Debian Paket unicode-cldr-core_41-0.1_all.deb mit dem Befehl `grep -r '"lou"'  usr/share/unicode/cldr/`.
+
+[lou_in_66_languages.txt](https://github.com/bschmalhofer/bschmalhofer.github.com/files/13323531/lou_in_66_languages.txt)
+
+
+
