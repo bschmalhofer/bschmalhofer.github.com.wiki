@@ -12,7 +12,7 @@ Aktuell sind die Tasten für:
 als Deadkeys definiert. Also "\`" + "\`" = \`. Bzw "\`" + " " = \`. "\`" + "a" = à.
 Die Tilde "~" und das einfache Hochkomma "'" sind keine Deadkeys. Sie werden ja für das Home-Verzeichnis und für Quotes dauernd gebraucht.
 
-Die Taste "Druck" ist als Compose Key definiert. Siehe https://help.ubuntu.com/community/ComposeKey und https://tuttle.github.io/python-useful/compose-key-cheat-sheet.html.
+Die Feststelltaste, Caps Lock, ist als Compose Key definiert. Siehe https://help.ubuntu.com/community/ComposeKey und https://tuttle.github.io/python-useful/compose-key-cheat-sheet.html.
 Einige Buchstaben sind auch über AltGr verfügbar, aber das lasse ich außen vor, ist zu verwirrend.
 
 Die Liste der Buchstaben basiert auf [Ti Liv Kréyòl](https://sites.google.com/view/learnlouisianacreole/lessons/lesson-1).
