@@ -1,5 +1,0 @@
-
-* Kanapee
-* Track
-* Trottwa
-* Parasoi
