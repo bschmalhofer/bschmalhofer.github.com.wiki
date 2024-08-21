@@ -11,6 +11,8 @@
 * Potschamperl
 * Schariwari
 * komod
+* leger
+* Duschn
 * d'Accord
 * Kurrasch
 * Lackl
@@ -27,6 +29,8 @@
 * zuzln
 * Plafond
 * sakradi
+* Cousin, Cousine
+* Fisematenten
 
 # Quellen
 
